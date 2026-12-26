@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "manifestRevision": 5,
+  "channel": "stable",
+  "status": "published",
+  "published": true,
+  "defaultChannel": true,
+  "requiresExplicitOptIn": false,
+  "applicationId": "ru.lieue.launcher",
+  "versionName": "1.0.0",
+  "versionCode": 5,
+  "proposedTag": "v1.0.0",
+  "releaseDateUtc": "2026-12-26T13:06:18Z",
+  "asset": {
+    "futureReleaseAssetName": "LIEUE-Lite-1.0.0.apk",
+    "url": "https://github.com/VDVADULA/LIEUE-Launcher-for-TD98-Pro-C50A/releases/download/v1.0.0/LIEUE-Lite-1.0.0.apk",
+    "fileSizeBytes": 7000000,
+    "sha256": "062bdda63058ce623d3ded561cba06c31c1171819642be04ca1c04368b7e1967"
+  },
+  "signing": {
+    "certificateSha256": "87:08:D4:19:74:E9:93:E4:2E:96:91:8F:47:AE:7F:36:18:42:7F:0F:DE:22:6F:DA:1E:E8:6C:6F:89:49:E3:DA",
+    "signerCount": 1,
+    "publicKeyAlgorithm": "RSA",
+    "publicKeySizeBits": 3072,
+    "schemes": [
+      "v3"
+    ]
+  },
+  "minSdkVersion": 30,
+  "targetSdkVersion": 30,
+  "releaseNotesUrl": "https://github.com/VDVADULA/LIEUE-Launcher-for-TD98-Pro-C50A/releases/tag/v1.0.0",
+  "hardwareVerified": true,
+  "eligibleForAutomaticUpdate": true,
+  "releaseNotes": {
+    "ru": "• В меню обновлений и истории версий теперь видно только название версии.\n• После установки проверьте, что ваши плитки, тема и фон остались на месте.",
+    "en": "• The update screen and version history now show the version without an internal build number.\n• After updating, check that your tiles, theme and wallpaper are still in place."
+  }
+}
