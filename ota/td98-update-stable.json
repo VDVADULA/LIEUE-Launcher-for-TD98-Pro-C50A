@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "manifestRevision": 8,
+  "manifestRevision": 15,
   "channel": "stable",
   "status": "published",
   "published": true,
   "defaultChannel": true,
   "requiresExplicitOptIn": false,
   "applicationId": "ru.lieue.launcher",
-  "versionName": "1.0.1",
-  "versionCode": 8,
-  "proposedTag": "v1.0.1",
-  "releaseDateUtc": "2026-12-26T18:26:03Z",
+  "versionName": "1.0.2",
+  "versionCode": 15,
+  "proposedTag": "v1.0.2",
+  "releaseDateUtc": "2026-12-27T20:31:25Z",
   "asset": {
-    "futureReleaseAssetName": "LIEUE-Lite-1.0.1.apk",
-    "url": "https://github.com/VDVADULA/LIEUE-Launcher-for-TD98-Pro-C50A/releases/download/v1.0.1/LIEUE-Lite-1.0.1.apk",
-    "fileSizeBytes": 7008192,
-    "sha256": "eb82601525513adc7c4fde214d12468fec42a1357784ff9f4027d21400d04902"
+    "futureReleaseAssetName": "LIEUE-Lite-1.0.2.apk",
+    "url": "https://github.com/VDVADULA/LIEUE-Launcher-for-TD98-Pro-C50A/releases/download/v1.0.2/LIEUE-Lite-1.0.2.apk",
+    "fileSizeBytes": 7032768,
+    "sha256": "e4d787c3d8f83cabe49392391dfe2a4e14eb864fdf52e0ed38d563e41b73a268"
   },
   "signing": {
     "certificateSha256": "87:08:D4:19:74:E9:93:E4:2E:96:91:8F:47:AE:7F:36:18:42:7F:0F:DE:22:6F:DA:1E:E8:6C:6F:89:49:E3:DA",
@@ -28,11 +28,11 @@
   },
   "minSdkVersion": 30,
   "targetSdkVersion": 30,
-  "releaseNotesUrl": "https://github.com/VDVADULA/LIEUE-Launcher-for-TD98-Pro-C50A/releases/tag/v1.0.1",
+  "releaseNotesUrl": "https://github.com/VDVADULA/LIEUE-Launcher-for-TD98-Pro-C50A/releases/tag/v1.0.2",
   "hardwareVerified": true,
   "eligibleForAutomaticUpdate": true,
   "releaseNotes": {
-    "ru": "• При быстром выборе темы фон обновляется, когда вы остановитесь на нужном варианте. Рамка следует за пультом сразу.\n• Кнопка «Тема по умолчанию» теперь меняет цвет вместе с меню.\n• Выберите заставку стрелками и откройте «На весь экран». Предпросмотр не меняет сохранённую сцену.\n• Известная проблема на C50A при нехватке памяти — после долгого просмотра 4K домашний экран может зависнуть или пропустить первое нажатие. Пока рекомендуем 1080p. Иногда после обновления требуется повторно открыть HOME.",
-    "en": "• When you move quickly through themes, the highlight follows the remote immediately. The background updates when you stop.\n• The default theme button now follows the menu palette.\n• Highlight a screensaver with the arrow keys and open it full screen without changing your saved scene.\n• Known issue on C50A under memory pressure — after extended 4K playback, Home may freeze or miss the first key press. For now we recommend 1080p. You may also need to reopen Home after updating."
+    "ru": "Bug Fix & Optimization",
+    "en": "Bug Fix & Optimization"
   }
 }
