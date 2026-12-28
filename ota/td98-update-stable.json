@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "manifestRevision": 16,
+  "manifestRevision": 18,
   "channel": "stable",
   "status": "published",
   "published": true,
   "defaultChannel": true,
   "requiresExplicitOptIn": false,
   "applicationId": "ru.lieue.launcher",
-  "versionName": "1.0.3",
-  "versionCode": 16,
-  "proposedTag": "v1.0.3",
-  "releaseDateUtc": "2026-12-28T12:20:05Z",
+  "versionName": "1.0.4",
+  "versionCode": 18,
+  "proposedTag": "v1.0.4",
+  "releaseDateUtc": "2026-12-28T14:03:21Z",
   "asset": {
-    "futureReleaseAssetName": "LIEUE-Lite-1.0.3.apk",
-    "url": "https://github.com/VDVADULA/LIEUE-Launcher-for-TD98-Pro-C50A/releases/download/v1.0.3/LIEUE-Lite-1.0.3.apk",
-    "fileSizeBytes": 7040960,
-    "sha256": "ae9d0cedab1c34abbb2314ee35e6884c249360d0f7d063d5d0badb320b0bb8d3"
+    "futureReleaseAssetName": "LIEUE-Lite-1.0.4.apk",
+    "url": "https://github.com/VDVADULA/LIEUE-Launcher-for-TD98-Pro-C50A/releases/download/v1.0.4/LIEUE-Lite-1.0.4.apk",
+    "fileSizeBytes": 7057344,
+    "sha256": "843d75cfc000d3fbbdc9f214053b685ef85cfcd39bea5c7baac2217ba4396597"
   },
   "signing": {
     "certificateSha256": "87:08:D4:19:74:E9:93:E4:2E:96:91:8F:47:AE:7F:36:18:42:7F:0F:DE:22:6F:DA:1E:E8:6C:6F:89:49:E3:DA",
@@ -28,11 +28,11 @@
   },
   "minSdkVersion": 30,
   "targetSdkVersion": 30,
-  "releaseNotesUrl": "https://github.com/VDVADULA/LIEUE-Launcher-for-TD98-Pro-C50A/releases/tag/v1.0.3",
+  "releaseNotesUrl": "https://github.com/VDVADULA/LIEUE-Launcher-for-TD98-Pro-C50A/releases/tag/v1.0.4",
   "hardwareVerified": true,
   "eligibleForAutomaticUpdate": true,
   "releaseNotes": {
-    "ru": "Улучшена интеграция с Telegram-ботом",
-    "en": "Improved Telegram bot integration"
+    "ru": "Улучшена автопроверка обновлений и исправлена история версий",
+    "en": "Improved automatic update checks and fixed version history"
   }
 }
