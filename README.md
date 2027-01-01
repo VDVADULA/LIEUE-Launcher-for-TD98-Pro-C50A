@@ -4,7 +4,7 @@
 
 **Любимые приложения сразу под рукой.** Нажмите «Домой» на пульте, чтобы открыть свой ряд кинотеатров и видеосервисов. В LIEUE нет рекламы и баннеров. В бесплатной Lite можно увеличить плитки и скрыть лишние приложения без регистрации.
 
-**[Скачать LIEUE Lite 1.0.6 · APK](https://github.com/VDVADULA/LIEUE-Launcher-for-TD98-Pro-C50A/releases/download/v1.0.6/LIEUE-Lite-1.0.6.apk)**　·　[Bug Fix & Optimization](https://github.com/VDVADULA/LIEUE-Launcher-for-TD98-Pro-C50A/releases/tag/v1.0.6)　·　[Telegram-бот](https://t.me/LIEUEbot)
+**[Скачать LIEUE Lite 1.0.7 · APK](https://github.com/VDVADULA/LIEUE-Launcher-for-TD98-Pro-C50A/releases/download/v1.0.7/LIEUE-Lite-1.0.7.apk)**　·　[Что нового в 1.0.7](https://github.com/VDVADULA/LIEUE-Launcher-for-TD98-Pro-C50A/releases/tag/v1.0.7)　·　[Telegram-бот](https://t.me/LIEUEbot)
 
 **Уже пользуетесь LIEUE?** Откройте **Настройки → Система → Обновление ПО → Проверить обновления** и подтвердите установку.
 
